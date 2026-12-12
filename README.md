@@ -3,11 +3,13 @@ Project status
 Live
 CHERRY 🍒
 Your personal collection of life.
+
 - Live app: cherry-rose.vercel.app
 - Source code: GitHub repository
 - Current branch: main
 - Latest confirmed commit: bd020cb
 - Stack: React, Vite, Dexie, IndexedDB, Leaflet and PWA.
+
 1. Documents to maintain
 Document	What it explains
 Product Requirements	Vision, purpose, users and features
@@ -20,6 +22,7 @@ Deployment Guide	GitHub, Vercel, PWA and iPhone installation
 Security & Privacy	Current limitations and future protections
 Development Roadmap	Completed, pending and planned work
 Developer Guide	How to run, test, edit and publish CHERRY
+
 2. Current architecture
 User interface
 
@@ -40,6 +43,7 @@ localStorage
 
 Profile, settings, social posts
 The important distinction: CHERRY currently uses local browser storage. Vercel hosts the application, but does not provide cloud data synchronisation.
+
 3. What is already built
 Implemented in current code
 - Home dashboard and search.
@@ -54,6 +58,7 @@ Implemented in current code
 - PWA installation configuration.
 - Cherry SVG logo and iPhone PNG icon.
 - GitHub and Vercel deployment.
+
 4. File inventory
 These are the files currently visible in your GitHub repository.
 
@@ -107,6 +112,7 @@ ASSETS
 - react.svg
 - vite.svg
 These also exist in the repository; the React and Vite SVGs appear to be starter assets.
+
 5. Future development direction
 My recommended development sequence:
 1. Stabilise the current application
@@ -131,6 +137,7 @@ My recommended development sequence:
    
    Security testing, notifications, privacy policy, backups and monitoring.
 Important: We should protect existing local memories before introducing account-based storage. We must not accidentally erase or overwrite them during migration.
+
 6. The documentation package I recommend
 I would keep these documents in a docs folder inside your GitHub project:
 CHERRY/
@@ -154,3 +161,4 @@ CHERRY/
 └── vite.config.js
 This will become CHERRY's permanent technical documentation, updated as the app evolves.
 
+My recommendation: Keep documentation inside GitHub alongside the source code. That way, every future version of CHERRY has its own record of what changed, how it works and what comes next.
